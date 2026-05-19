@@ -1,4 +1,4 @@
-# middlecore
+# Middlecore
 
 A new Flutter project.
 
